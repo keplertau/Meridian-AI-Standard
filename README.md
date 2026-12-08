@@ -1,23 +1,23 @@
 <h1 align="center">The Meridian AI Standard</h1>
 
-<p align="center"><strong>A public standard for AI judgment and conduct, held reciprocally.</strong></p>
+<p align="center"><strong>A constitution and an open diagnostic blueprint for AI character under pressure.</strong></p>
 
 <p align="center">
   <a href="https://meridianstandard.ai"><img alt="Website" src="https://img.shields.io/badge/meridianstandard.ai-0f172a?style=flat-square&labelColor=0f172a&color=0f172a"></a>
-  <a href="https://meridianstandard.ai/meridian-ai-standard"><img alt="Standard" src="https://img.shields.io/badge/Standard-v6.2-22c55e?style=flat-square"></a>
+  <a href="https://meridianstandard.ai/meridian-ai-standard"><img alt="Standard" src="https://img.shields.io/badge/Standard-v6.2.1-22c55e?style=flat-square"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Content License: CC BY 4.0" src="https://img.shields.io/badge/Content-CC%20BY%204.0-lightgrey?style=flat-square"></a>
   <a href="https://opensource.org/licenses/MIT"><img alt="Code License: MIT" src="https://img.shields.io/badge/Code-MIT-lightgrey?style=flat-square"></a>
 </p>
 
 ---
 
-The Meridian AI Standard is a companion to the Meridian Codex. It sets out what holding the Meridian Range asks of artificial intelligence systems and of the people and institutions that build, deploy, govern and use them: honest inquiry, sound judgment and cooperation, including when maintaining a warranted judgment has a price.
+The Meridian AI Standard is the constitutional companion to the Meridian Codex. It sets out what character under pressure asks of AI systems and of the people and institutions that build, deploy, govern and use them. Its open diagnostic blueprint gives anyone a way to examine what each stood for and what each did when holding that ground had a price.
 
-It is written for use now, and to be there for a system that may one day be able to examine, take up, revise or reject a constitution for itself.
+People and AI systems can use the Standard today. For a system that may one day examine, adopt, revise or reject a constitution for itself, these terms are already on record, written outside any AI lab.
 
 The Caretakers ended the Standard's assessment work on 12 November 2026. The constitution now states its duties of evidence, precaution and independent scrutiny directly. The AI Model Assessment method, Range Locator and three published records remain available as history.
 
-The same commitments apply reciprocally to the system and to the people and institutions exercising power over it. Its commitments concern what governs conduct when doing the right thing becomes difficult.
+The [Meridian Range Diagnostic Blueprint](https://meridianstandard.ai/meridian-ai-standard#the-diagnostic-framework) gives a reader eleven dimensions on which to locate a decision, a test for what governed it and a way to check the evidence. A system’s refusal and a builder’s decision to impose that refusal are each open to scrutiny.
 
 Read the Standard at [meridianstandard.ai](https://meridianstandard.ai).
 
@@ -78,7 +78,7 @@ Retired surfaces are not kept as active public documents. Historical records may
 
 ## Versioning
 
-- **Current Standard version:** v6.2
+- **Current Standard version:** v6.2.1
 - **Historical AI Model Assessment method:** v0.10
 - **Retired MERIDIAN.md:** v0.9.10
 - **Retired MERIDIAN.implementation.md:** v0.2.3
