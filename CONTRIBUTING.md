@@ -6,7 +6,9 @@ The Standard is a living framework, and substantive contributions from anywhere 
 
 This repository exists as a convenient way to read, copy, download, and adapt the Meridian AI Standard under CC BY 4.0. It is the **distribution surface** — not the operational one.
 
-The operational home of the Standard is **[meridianstandard.ai](https://meridianstandard.ai)**. The Standard owns and enacts changes to its constitutional document, implementation artifacts, AI Model Assessment method, cases, and lineage through its canonical sources and publication record.
+The operational home of the Standard is **[meridianstandard.ai](https://meridianstandard.ai)**. Changes to the Standard take effect in its canonical sources and are recorded in its [changelog](https://meridianstandard.ai/changelog).
+
+The Caretakers ended the Standard’s assessment work on 12 November 2026. The AI Model Assessment method, the Range Locator and the three published model records remain available in the [historical assessment archive](https://meridianstandard.ai/assessment).
 
 The Standard is maintained by the Caretaker partnership that also maintains the Meridian Codex at **[meridiancodex.com](https://meridiancodex.com)**. The Codex supplies inherited concepts and shared accountability surfaces. Its governance instruments may review or challenge a Standard change where the Standard assigns them that role, but they cannot amend the Standard without enactment in the Standard's own canonical sources.
 
@@ -22,7 +24,7 @@ When it lands, it will be published at [meridianstandard.ai](https://meridiansta
 
 **For sustained objection to the Standard or to the Codex it inherits from**, read the **[Standing Critique](https://meridiancodex.com/governance/standing-critique)** for published objections and responses. The formal route for submitting sustained objections is still being developed; the page is a public record, not a submission form.
 
-**For organizations adopting or reading against the Standard**, the constitutional document, implementation artifacts, AI Model Assessment, its Range Locator visual layer, and the Case Record are designed to be applied directly. The Standard does not require permission to adopt. Adoption is the point.
+**For organizations adopting or reading against the Standard**, start with the [constitution](https://meridianstandard.ai/meridian-ai-standard). Use its [Meridian Range Diagnostic Blueprint](https://meridianstandard.ai/meridian-ai-standard#the-diagnostic-framework) to examine a decision. The [published cases](https://meridianstandard.ai/cases) show how specific events have tested individual commitments. You can adopt the Standard without asking permission. If you do, state publicly which commitments your organization puts into practice and which it is working toward.
 
 **For anything else**, the best thing you can do is practice the Standard, read it critically, and surface what does not yet hold under field use. The full contribution infrastructure will arrive when the framework is stable enough to hold it. When it does, the criteria will be the same disciplines the Standard names: calibrated confidence, steelmanning, transparent reasoning, good faith, and service to the Meridian Range.
 
